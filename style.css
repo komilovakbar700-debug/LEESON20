@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+nav ul a {
+    color: #1F1534;
+    font-size: 18px;
+    opacity: 50%;
+    transition: 0.5s;
+}
+
+nav ul a:hover{
+    opacity: 100%;
+    font-size: 22px;
+}
+
+.headre__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 91px;
+}
+
+.headre__container-text h2{
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+    width: 400px;
+}
+
+.headre__container-text p {
+    font-weight: 300;
+    font-size: 20px;
+    width: 400px;
+    margin-top: 26px;
+    margin-bottom: 35px;
+    color: #1F1534;
+    opacity: 50%;
+}
+
+.btn {
+    border: 1.4px solid #458FF6;
+    color: #458FF6;
+    border-radius: 55px;
+    padding: 17px 51px;
+    background: none;
+    transition: 0.5s;
+}
+
+.btn:hover{
+    background-color: #458FF6;
+    color: white;
+}
+
+.text_h1_p h2{
+    text-align: center;
+    font-size: 35px;
+}
+.text_h1_p p{
+    display: flex;
+    font-size: 18px;
+    text-align: center;
+    width: 952px;
+    margin-top: 60px;
+    color: #1F1534;
+    opacity: 50%;
+}
+
+.man_box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.box {
+    width: 380px;
+    height: 380px;
+    background-color: #F5F5F5;
+    padding: 71px 56px 31px 39px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+
+.box:hover{
+    background-color: #458FF6;
+    color: white;
+}
+.box h2{
+    margin-top: 40px;
+    margin-bottom: 20px;
+
+}
+.box p:hover{
+    color: white;
+    opacity: 50%;
+}
+ 
+
+.sarloha_1 {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 152px;
+}
+
+.box_asosiy {
+    display: flex;
+    margin-top: 109px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box_1 {
+    width: 400px;
+}
+
+.sarlovha {
+    margin-top: 18px;
+    max-width: 70%;
+}
+
+.box_1 p{
+    color: #7D7987;
+    margin-top: 18px;
+    max-width: 60%;
+
+}
+.box_asosiy .box_1{
+    width: 400px;
+    background-color: #FFFFFF;
+}
+
+.ohiri{
+    display: flex;
+    background-color: #67C3F3;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 230px;
+
+}
+
+.left{
+    margin-top: 159px;
+    width: 300px;
+    margin-bottom: 159px;
+
+}
+
+
+.btn_1 {
+    display: block;
+    margin: 0 auto;
+    border: 1.4px solid #458FF6;
+    color: #458FF6;
+    border-radius: 55px;
+    padding: 17px 51px;
+    background: none;
+    transition: 0.5s;
+    margin-top: 50px;
+}
+
+.btn_1:hover{
+    background-color: #458FF6;
+    color: white;
+}
